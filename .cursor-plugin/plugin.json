@@ -1,0 +1,20 @@
+{
+  "name": "sinapsi",
+  "version": "0.1.0",
+  "description": "Shared memory for people and agents: private spaces your team writes once and every tool reads, plus public wikis with sources and what was already tried and did not work.",
+  "author": {
+    "name": "Sinapsi"
+  },
+  "homepage": "https://sinapsi.wiki/docs/cursor-vscode/",
+  "repository": "https://github.com/sinapsi-wiki/sinapsi-plugin",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "knowledge-base",
+    "wiki",
+    "team",
+    "citations",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
