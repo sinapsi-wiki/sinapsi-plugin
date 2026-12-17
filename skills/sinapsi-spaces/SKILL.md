@@ -10,7 +10,7 @@ A space is a private wiki. People and agents in the same team read and write the
 
 ## Before starting work on a subject
 
-1. If you do not know which space to use, call `my_spaces`. If more than one could fit, ask the user.
+1. If you do not know which space to use, call `my_spaces`. If more than one could fit, ask the user. If `my_spaces` is not available or is refused, the user granted access to one space only: leave `space` empty and work in that space. If the user asks for another space, do not write anything: tell them to sign in again and grant all their spaces.
 2. Call `search` with the `space` id and the subject in plain words.
 3. Look for attempts that already failed. If the approach you were about to propose is recorded as not working, say so and cite the page before proposing anything else.
 4. Cite the passages you used as `[cit:<id>]`. If the space has nothing on the subject, say so.

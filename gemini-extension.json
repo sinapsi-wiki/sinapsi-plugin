@@ -1,6 +1,6 @@
 {
   "name": "sinapsi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared memory for people and agents: private spaces your team writes once and every tool reads, plus public wikis with sources and what was already tried and did not work.",
   "mcpServers": {
     "sinapsi": {

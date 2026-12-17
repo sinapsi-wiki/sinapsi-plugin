@@ -10,15 +10,15 @@ Shared memory for people and agents: private spaces your team writes once and ev
 
 ## Sign in
 
-The plugin connects to `https://sinapsi.wiki/mcp/`. The first time, your browser opens and you sign in to Sinapsi with Google, GitHub or an email link. You choose whether to grant all your spaces or one. No key to copy. An account is free: [plans](https://sinapsi.wiki/pricing/).
+The plugin connects to `https://sinapsi.wiki/mcp/`. The first time, your browser opens and you sign in to Sinapsi with Google, GitHub or an email link. You choose whether to grant all your spaces or one. With one space, your assistant works only there and cannot list the others; to change this, sign in again and grant all your spaces. No key to copy. An account is free: [plans](https://sinapsi.wiki/pricing/).
 
 ## Install
 
-**Cursor**, before it is in the marketplace: copy this folder to `~/.cursor/plugins/local/sinapsi` and reload the window.
+**Cursor**, before it is in the marketplace: copy this folder to `~/.cursor/plugins/local/sinapsi`, reload the window and sign in to the `sinapsi` server when Cursor shows that it needs authentication.
 
-**Antigravity:** `agy plugin install https://github.com/sinapsi-wiki/sinapsi-plugin`
+**Antigravity:** `agy plugin install https://github.com/sinapsi-wiki/sinapsi-plugin`, then open `/plugin`, choose `sinapsi` and **Sign in**. Sign-in does not start by itself: until you do this, the Sinapsi tools are missing.
 
-**Gemini CLI:** `gemini extensions install https://github.com/sinapsi-wiki/sinapsi-plugin`
+**Gemini CLI:** `gemini extensions install https://github.com/sinapsi-wiki/sinapsi-plugin`. Google no longer supports Gemini CLI with Gemini Code Assist for individuals: with a personal account, use Antigravity.
 
 ## Try it
 
