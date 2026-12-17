@@ -10,7 +10,7 @@ Shared memory for people and agents: private spaces your team writes once and ev
 
 ## Sign in
 
-The plugin connects to `https://sinapsi.wiki/mcp/`. The first time, your browser opens and you sign in to Sinapsi with Google, GitHub or an email link. You choose whether to grant all your spaces or one. With one space, your assistant works only there and cannot list the others; to change this, sign in again and grant all your spaces. No key to copy. An account is free: [plans](https://sinapsi.wiki/pricing/).
+The plugin connects to `https://sinapsi.wiki/mcp/`. The first time, your browser opens and you sign in to Sinapsi with Google, GitHub or an email link. You choose whether to grant all your spaces or one. With one space, your assistant works only there and cannot list the others; to change this, sign in again and grant all your spaces. In Cursor, open **Customize > MCPs > sinapsi**, press **Sign Out**, then **Sign In**: asking in chat keeps the old access. No key to copy. An account is free: [plans](https://sinapsi.wiki/pricing/).
 
 ## Install
 
