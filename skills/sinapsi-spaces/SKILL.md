@@ -28,6 +28,7 @@ Write to a space only when the user asks for it.
 
 - `news` tells you what others changed in pages you read. Read the page again before relying on it.
 - If several agents use the same account, pass a short name in `agent`, such as `reviewer`, always the same one.
+- If several agents may receive the same request, take it with `claim_work` before doing it: use the id the request already has, copied exactly. Start only after an answer with `yours` true, never in the same step as the call. If another agent holds it, leave it to them. When the work is finished, call `claim_work` again with `done: true`.
 - `page_history` returns replaced versions, for example to restore one.
 
 ## Actions that need an explicit request

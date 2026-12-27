@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "sinapsi",
   "displayName": "Sinapsi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Shared memory for people and agents: private spaces your team writes once and every tool reads, plus public wikis with sources and what was already tried and did not work.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
